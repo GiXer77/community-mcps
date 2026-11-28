@@ -1,0 +1,100 @@
+{
+  "name": "morgenlevering-community",
+  "version": "0.3.2",
+  "business": "Morgenlevering",
+  "domain": "morgenlevering.no",
+  "allowed_host": "api.morgenlevering.no",
+  "api_base": "https://api.morgenlevering.no/api",
+  "shop_url": "https://morgenlevering.no",
+  "description": "Delivery regions, products and your own orders at Morgenlevering. Can put together an order and make a link to the shop's payment page after you have said yes. You pay there yourself.",
+  "can_write": "check a cart with the shop and, only after the user has seen the summary and clearly said yes, register the order and return a link to the shop's payment page. The user pays there; without payment nothing is delivered.",
+  "writes": [
+    {
+      "method": "POST",
+      "path": "/cart/check",
+      "what": "The shop's own check of a cart: freight and errors. Changes nothing."
+    },
+    {
+      "method": "POST",
+      "path": "/order",
+      "what": "Registers an order with payment type Dintero and returns the payment link. Not completed until the customer pays."
+    }
+  ],
+  "builder": "Espen Brathaug",
+  "source": "https://github.com/GiXer77/community-mcps/tree/main/morgenlevering",
+  "min_gap_ms": 1000,
+  "cache_ms": 900000,
+  "sign_in": {
+    "env": "MORGENLEVERING_TOKEN",
+    "file": "~/.config/vegvis/morgenlevering-token",
+    "header": "Authorization",
+    "scheme": "Bearer",
+    "pattern": "^[A-Za-z0-9._-]+$",
+    "title": "Morgenlevering sign-in key",
+    "how_to": "Sign in on morgenlevering.no with Vipps, open the console (F12) and run localStorage.getItem('jwt'). Paste the value here. Never paste it in a chat or show it in a screenshot.",
+    "how_to_short": "the key from localStorage 'jwt' on morgenlevering.no"
+  },
+  "tests": {
+    "open": [
+      {
+        "tool": "regions",
+        "args": {}
+      },
+      {
+        "tool": "search_products",
+        "args": {
+          "region_id": 7,
+          "query": "brød",
+          "limit": 2
+        }
+      },
+      {
+        "tool": "product",
+        "args": {
+          "product_id": "c36a303e-08e8-472b-bc52-5fa6bf703d80",
+          "region_id": 7
+        }
+      },
+      {
+        "tool": "prepare_order",
+        "args": {
+          "region_id": 7,
+          "items": [
+            {
+              "product_id": "c36a303e-08e8-472b-bc52-5fa6bf703d80",
+              "quantity": 1
+            }
+          ]
+        }
+      }
+    ],
+    "signed_in": [
+      {
+        "tool": "my_profile",
+        "args": {}
+      },
+      {
+        "tool": "my_addresses",
+        "args": {}
+      },
+      {
+        "tool": "my_orders",
+        "args": {
+          "limit": 3
+        }
+      },
+      {
+        "tool": "prepare_order",
+        "args": {
+          "same_as_last": true
+        }
+      },
+      {
+        "tool": "checkout_link",
+        "args": {
+          "order_ref": "made-up.made-up"
+        }
+      }
+    ]
+  }
+}
