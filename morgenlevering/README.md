@@ -21,7 +21,7 @@ You can say «bestill det samme som sist fra Morgenlevering til tirsdag». The a
 
 - It never pays. `checkout_link` is the only tool that changes anything, and it takes only the reference from the summary you saw, so the AI cannot change products, date, address or total in between.
 - The payment link is returned only when it is https on `dintero.com`, the shop's payment provider.
-- If you cancel on the payment page, the order is gone: the cart on the website is empty and nothing shows in your order history. Ask for a new summary to try again.
+- If you cancel on the payment page, the order is cancelled and nothing is delivered. It shows as cancelled in your order history. Ask for a new summary to try again.
 - It cannot fill the cart on the website or in the app. The shop keeps the cart in the browser only.
 - Accounts with a company account (invoice) and orders with a total of 0 are refused.
 - It calls only `api.morgenlevering.no`, the interface the shop's own website uses. Every write it may make is listed in `mcp.config.json` under `writes`; anything else is refused by the runtime.
@@ -40,7 +40,7 @@ claude mcp add morgenlevering -- node /path/to/community-mcps/morgenlevering/ser
 
 ## Checked
 
-Version 0.3.2: the builder's test passed with the sign-in from a file and from settings, see [TEST-REPORT.md](TEST-REPORT.md). The test shows what this version does; it does not prove what other versions do.
+Version 0.3.3: the builder's test passed with the sign-in from a file and from settings, see [TEST-REPORT.md](TEST-REPORT.md). The test shows what this version does; it does not prove what other versions do.
 
 Tried by me on 2026-11-28: an order put together by talking on a phone ended on Morgenlevering's payment page with Vipps.
 

@@ -177,7 +177,7 @@ export const tools = {
         orders_shown: shown.length,
         sum_total_nok: sum(paid.map((o) => o.total_nok)),
         sum_freight_nok: sum(paid.map((o) => o.freight_nok)),
-        sum_note: "Computed by the tool over the orders shown, without cancelled or refunded ones. Use these sums; do not add up again.",
+        sum_note: "Computed by the tool over the orders shown, without cancelled or refunded ones. Use these sums; do not add up again. A cancelled order may be one the customer stopped on the payment page before paying. This tool cannot see payments, so do not guess about charges or refunds.",
         orders: shown,
       };
     },
@@ -391,7 +391,7 @@ export const tools = {
           total_nok: Number(t.t),
           delivery_date: t.d,
           deliver_to: place(a),
-          next: "Give the user the payment link as it is. The order is not completed until the user has paid there. If the user does not pay, nothing is delivered. Tell the user this too: if they cancel on the payment page, the order is gone, the cart on the website will be empty and nothing shows in the order history; to try again, ask for a new summary with prepare_order. Afterwards my_orders shows whether it went through.",
+          next: "Give the user the payment link as it is. The order is not completed until the user has paid there. If the user does not pay, nothing is delivered. Tell the user this too: if they cancel on the payment page, the order is cancelled and nothing is delivered or charged; it shows as cancelled in the order history. To try again, ask for a new summary with prepare_order. Afterwards my_orders shows whether it went through.",
         };
       }
       return {

@@ -8,7 +8,7 @@ Unofficial MCPs for businesses I use as a customer. They let my own AI assistant
 
 | Folder | Business | Sign-in | Can write | Version |
 | --- | --- | --- | --- | --- |
-| [`morgenlevering/`](morgenlevering/) | Morgenlevering (morgenlevering.no) | The customer's own | Registers an order after a yes and returns the shop's payment link. Never pays | 0.3.2 |
+| [`morgenlevering/`](morgenlevering/) | Morgenlevering (morgenlevering.no) | The customer's own | Registers an order after a yes and returns the shop's payment link. Never pays | 0.3.3 |
 
 ## The rules every MCP here follows
 

@@ -1,6 +1,6 @@
 {
   "name": "morgenlevering-community",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "business": "Morgenlevering",
   "domain": "morgenlevering.no",
   "allowed_host": "api.morgenlevering.no",
