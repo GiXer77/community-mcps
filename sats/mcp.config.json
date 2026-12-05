@@ -1,0 +1,45 @@
+{
+  "name": "sats-community",
+  "version": "0.2.0",
+  "business": "SATS",
+  "domain": "sats.no",
+  "allowed_host": "www.sats.no",
+  "api_base": "https://www.sats.no",
+  "shop_url": "https://www.sats.no/booke",
+  "description": "SATS centers and group class timetables with waiting lists, and a link straight to the class on sats.no where you book it yourself. Reads only the public booking page; no sign-in. Cannot book, cancel or pay.",
+  "builder": "Espen Brathaug",
+  "source": "https://github.com/GiXer77/community-mcps/tree/main/sats",
+  "min_gap_ms": 1000,
+  "cache_ms": 300000,
+  "tests": {
+    "open": [
+      {
+        "tool": "find_centers",
+        "args": {
+          "query": "Ullevål"
+        }
+      },
+      {
+        "tool": "find_classes",
+        "args": {
+          "center_ids": [
+            "221"
+          ],
+          "limit": 3
+        }
+      },
+      {
+        "tool": "class_details",
+        "args": {
+          "class_id": "221p0"
+        }
+      },
+      {
+        "tool": "booking_link",
+        "args": {
+          "class_id": "221p0"
+        }
+      }
+    ]
+  }
+}
