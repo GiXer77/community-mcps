@@ -66,7 +66,7 @@ const code = (e) => (/^[\w.-]{1,60}$/.test(e?.data?.code || "") ? e.data.code : 
 
 export const tools = {
   regions: {
-    description: "Delivery regions of Morgenlevering, with the region id the other tools need and the order deadline. No sign-in.",
+    description: "Delivery regions of Morgenlevering (breakfast and gifts delivered early in the morning, not groceries), with the region id the other tools need and the order deadline. No sign-in.",
     inputSchema: { type: "object", properties: {}, additionalProperties: false },
     run: async () => {
       const regions = await cached("regions", () => api("/region"));
@@ -82,7 +82,7 @@ export const tools = {
   },
   search_products: {
     description:
-      "Search the products of Morgenlevering in one region: name, price, producer and which dates it can be delivered. No sign-in. Give a link to the product; the customer orders and pays on morgenlevering.no.",
+      "Morgenlevering delivers breakfast and gifts to the door early in the morning: bread, rolls, pastries, breakfast boxes, spreads, juice, coffee, flowers and gifts. It is not a grocery store: no milk, meat, vegetables, dairy or household goods. For everyday groceries, do not use this tool; use a grocery shop instead. Search the products of Morgenlevering in one region: name, price, producer and which dates it can be delivered. No sign-in. Give a link to the product; the customer orders and pays on morgenlevering.no.",
     inputSchema: {
       type: "object",
       properties: {

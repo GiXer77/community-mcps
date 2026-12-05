@@ -2,6 +2,8 @@
 
 An MCP that lets your own AI assistant read your orders at morgenlevering.no and put a new order together. **Unofficial: not made, checked or approved by Morgenlevering.**
 
+Morgenlevering delivers breakfast and gifts early in the morning (bread, pastries, breakfast boxes, spreads, flowers). It is not a grocery store, and the tool says so, so an AI does not pick it for everyday groceries.
+
 You can say «bestill det samme som sist fra Morgenlevering til tirsdag». The assistant shows a summary. After your yes it registers the order and gives you a link to Morgenlevering's own payment page. You pay there yourself. If you do not pay, nothing is delivered.
 
 ## Tools
@@ -40,7 +42,7 @@ claude mcp add morgenlevering -- node /path/to/community-mcps/morgenlevering/ser
 
 ## Checked
 
-Version 0.3.3: the builder's test passed with the sign-in from a file and from settings, see [TEST-REPORT.md](TEST-REPORT.md). The test shows what this version does; it does not prove what other versions do.
+Version 0.3.4: the builder's test passed with the sign-in from a file and from settings, see [TEST-REPORT.md](TEST-REPORT.md). The test shows what this version does; it does not prove what other versions do.
 
 Tried by me on 2026-11-28: an order put together by talking on a phone ended on Morgenlevering's payment page with Vipps.
 

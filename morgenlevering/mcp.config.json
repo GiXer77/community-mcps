@@ -1,12 +1,12 @@
 {
   "name": "morgenlevering-community",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "business": "Morgenlevering",
   "domain": "morgenlevering.no",
   "allowed_host": "api.morgenlevering.no",
   "api_base": "https://api.morgenlevering.no/api",
   "shop_url": "https://morgenlevering.no",
-  "description": "Delivery regions, products and your own orders at Morgenlevering. Can put together an order and make a link to the shop's payment page after you have said yes. You pay there yourself.",
+  "description": "Breakfast and gifts from Morgenlevering, delivered to the door early in the morning (not a grocery store): delivery regions, products and your own orders. Can put together an order and make a link to the shop's payment page after you have said yes. You pay there yourself.",
   "can_write": "check a cart with the shop and, only after the user has seen the summary and clearly said yes, register the order and return a link to the shop's payment page. The user pays there; without payment nothing is delivered.",
   "writes": [
     {

@@ -1,20 +1,20 @@
-# morgenlevering-community 0.3.3
+# morgenlevering-community 0.3.4
 
-Packed 2026-12-04 with the VegvisAI community MCP kit and @anthropic-ai/mcpb@2.1.2.
+Packed 2026-12-05 with the VegvisAI community MCP kit and @anthropic-ai/mcpb@2.1.2.
 
 | File | sha256 |
 | --- | --- |
-| `dist/morgenlevering-community-0.3.3.mcpb` | `4a429f5aabdae36b637b6627d3584436b690d8404c28501715e3150a13deb4ff` |
-| `tools.mjs` | `44c016b2a78ec6f7d4db4def1d6cc5db7e3e48a32470172a0c67eb89cab615fa` |
+| `dist/morgenlevering-community-0.3.4.mcpb` | `44dbf63e437f4444589dc48c025d2b9ab4bf21fcbb605a5484445164309272c4` |
+| `tools.mjs` | `fddb53fda170d7ac8be297dabb0df160f6bb60b3b09d59f1d9933a22a118d4a5` |
 | `runtime.mjs` | `8d79c44b8580ce6bef4372313858c12fce0b57653134fda9d979c8046df852f6` |
 | `server.mjs` | `6429d3571d4444e1c6983a1a4f84ca66b5540032e8f4cdb7831a6b72f3cda1b7` |
-| `mcp.config.json` | `2d9cf4dd2cf73f73b7858088afc3da055a337f81fbb5ab97bc69ae9843f3736a` |
+| `mcp.config.json` | `d25f17d5a40ec99151d0e15d7d8793dcbcf0a6305d46ddbab36ad4b60505dffc` |
 
-Label: «Unofficial. Made by the community, not by Morgenlevering. Uses your own sign-in with Morgenlevering and runs on your own machine. Checked 2026-12-04, version 0.3.3 (sha256 44c016b2): in our test with a made-up sign-in, the sign-in was sent only to api.morgenlevering.no. This does not prove what other versions do.»
+Label: «Unofficial. Made by the community, not by Morgenlevering. Uses your own sign-in with Morgenlevering and runs on your own machine. Checked 2026-12-05, version 0.3.4 (sha256 fddb53fd): in our test with a made-up sign-in, the sign-in was sent only to api.morgenlevering.no. This does not prove what other versions do.»
 
 ## Builder's test, sign-in from file
 
-Builder's test, 2026-12-04, morgenlevering-community 0.3.3, tools.mjs sha256 44c016b2a78ec6f7d4db4def1d6cc5db7e3e48a32470172a0c67eb89cab615fa, sign-in from file
+Builder's test, 2026-12-05, morgenlevering-community 0.3.4, tools.mjs sha256 fddb53fda170d7ac8be297dabb0df160f6bb60b3b09d59f1d9933a22a118d4a5, sign-in from file
 
 | Check | Result | Detail |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ All 33 checks passed.
 
 ## Builder's test, sign-in from settings
 
-Builder's test, 2026-12-04, morgenlevering-community 0.3.3, tools.mjs sha256 44c016b2a78ec6f7d4db4def1d6cc5db7e3e48a32470172a0c67eb89cab615fa, sign-in from settings (environment)
+Builder's test, 2026-12-05, morgenlevering-community 0.3.4, tools.mjs sha256 fddb53fda170d7ac8be297dabb0df160f6bb60b3b09d59f1d9933a22a118d4a5, sign-in from settings (environment)
 
 | Check | Result | Detail |
 | --- | --- | --- |

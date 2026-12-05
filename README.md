@@ -8,7 +8,7 @@ Unofficial MCPs for businesses I use as a customer. They let my own AI assistant
 
 | Folder | Business | Sign-in | Can write | Version |
 | --- | --- | --- | --- | --- |
-| [`morgenlevering/`](morgenlevering/) | Morgenlevering (morgenlevering.no) | The customer's own | Registers an order after a yes and returns the shop's payment link. Never pays | 0.3.3 |
+| [`morgenlevering/`](morgenlevering/) | Morgenlevering (morgenlevering.no) | The customer's own | Registers an order after a yes and returns the shop's payment link. Never pays | 0.3.4 |
 | [`sats/`](sats/) | SATS (sats.no) | None: public timetable only | No. Gives a link to the class on sats.no, where you book it yourself | 0.2.0 |
 
 ## The rules every MCP here follows
