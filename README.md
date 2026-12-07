@@ -28,7 +28,7 @@ Each MCP is one folder made with the VegvisAI community MCP kit:
 | `mcp.config.json` | The business, its domain, the one host the MCP may call, every declared write, and the tests |
 | `tools.mjs` | The tools, written by hand |
 | `runtime.mjs`, `server.mjs` | The kit's shared runtime and entry point, unchanged |
-| `TEST-REPORT.md` | The builder's test for this version, with sha256 of every file |
+| `TEST-REPORT.md` | The developer's test for this version, with sha256 of every file |
 | `README.md` | What it does and how to use it |
 
 To add one: a new folder with the same files, and a new row in the table above.

@@ -42,7 +42,7 @@ claude mcp add morgenlevering -- node /path/to/community-mcps/morgenlevering/ser
 
 ## Checked
 
-Version 0.3.4: the builder's test passed with the sign-in from a file and from settings, see [TEST-REPORT.md](TEST-REPORT.md). The test shows what this version does; it does not prove what other versions do.
+Version 0.3.4: the developer's test passed with the sign-in from a file and from settings, see [TEST-REPORT.md](TEST-REPORT.md). The test shows what this version does; it does not prove what other versions do.
 
 Tried by me on 2026-11-28: an order put together by talking on a phone ended on Morgenlevering's payment page with Vipps.
 
